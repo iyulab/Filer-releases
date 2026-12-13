@@ -52,7 +52,7 @@ jobs:
   macos-sign:
     name: macOS sign and notarize
     needs: [build-mac]
-    uses: iyulab/tauri-release/.github/workflows/macos-signed.yml@28f0a5f02fe3409e97b2d9f7faab923e2c25faab # unreleased
+    uses: iyulab/tauri-release/.github/workflows/macos-signed.yml@27f4262b25c5f0ad55508ee6177f5f9245c87ff8 # unreleased
     permissions: {}
     secrets: inherit                      # RELEASE_BOT_PRIVATE_KEY (organization secret)
     with:
